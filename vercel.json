@@ -1,0 +1,8 @@
+{
+  "buildCommand": "cd frontend/campus-bite && npm ci && npm run build",
+  "outputDirectory": "frontend/campus-bite/dist",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

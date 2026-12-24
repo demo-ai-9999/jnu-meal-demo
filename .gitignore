@@ -1,0 +1,14 @@
+.env
+.env.*
+.env.example
+.DS_Store
+.venv/
+__pycache__/
+*.sqlite3*
+frontend/campus-bite/design/
+Step_07_Conditions/
+Step_08_Recommendation/
+강사용_정답표.md
+모의호출_검사.py
+실습_안내.md
+check_models.py
